@@ -19,7 +19,8 @@ int main() {
   {
     std::ofstream output(wrong_path,std::ios::binary|std::ios::trunc);
     assert(output);
-    const std::array<std::uint8_t,4096> wrong_rom{};
+    // Match the generated 8 KiB cartridge size so validation reaches SHA-256.
+    const std::array<std::uint8_t,8192> wrong_rom{};
     output.write(reinterpret_cast<const char*>(wrong_rom.data()),
                  static_cast<std::streamsize>(wrong_rom.size()));
     assert(output);
