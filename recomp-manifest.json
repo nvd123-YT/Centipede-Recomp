@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project_name": "Centipede-Recomp",
+  "tool": "Atari 2600 Recomp",
+  "exporter_version": "0.2.0",
+  "game": {
+    "input_filename": "Centipede.bin",
+    "rom_size_bytes": 8192,
+    "sha256": "6def669f54bd886f43026e7fc7f82b9acb92680bb3e3aa68da3767f8797c8cbe",
+    "reset_vector": "F000",
+    "mapper": "F8 (8K, 2 banks)",
+    "region": "NTSC initial profile",
+    "controllers": ["joystick", "paddle"]
+  },
+  "native_recompilation": {
+    "status": "static-block-code-generated",
+    "native_instruction_count": 3097,
+    "native_basic_block_count": 658,
+    "dynamic_exit_count": 0,
+    "unsupported_opcode_count": 0
+  },
+  "assets": {"raw_rom_included": false, "cartridge_data_embedded_as_cpp": false, "matching_rom_required": true}
+}
